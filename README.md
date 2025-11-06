@@ -527,7 +527,7 @@ MO4 Quantum OS aims to become the foundational operating system for next-generat
 **Michael Andrew Bettag**  
 Intelicore LLC
 
-- **Email**: mbettag@intelicore.com
+- **Email**: IntelicoreLLC@gmail.com  
 - **Research Collaboration**: Academic partnerships welcome
 - **Commercial Licensing**: Contact for opportunities
 - **Repository**: https://github.com/[Intelicore/MO4-Quantum-OS
