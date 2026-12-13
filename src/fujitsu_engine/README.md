@@ -30,13 +30,13 @@ python poc_22qubit.py
 
 ## Known issues to fix in the audit (do not treat as working yet)
 
-- `utilities/ibm_data_parser.py` hardcodes a Windows path:
-  `C:/Users/invit/Desktop/Fujitsu/MO4-Quantum-OS/data/raw` — must become
-  relative to the repo root or configurable.
+- `utilities/ibm_data_parser.py` now falls back to the repo-relative
+  `<repo>/data/raw`; confirm this resolves for your checkout.
 - `utilities/qarp_adapter.py` is an unimplemented stub (Fujitsu QARP SDK).
 - `vqe_implementation/molecules.py` `CH4Molecule.get_hamiltonian()` is a stub.
-- Accuracy numbers across the parent project disagree (README vs
-  validation_report.json); reconcile before publishing results.
+- Accuracy numbers across the parent project disagree (root README's single
+  "success %" vs the original validation report); present baseline vs QCE
+  side by side, not one headline number.
 
 ## License
 

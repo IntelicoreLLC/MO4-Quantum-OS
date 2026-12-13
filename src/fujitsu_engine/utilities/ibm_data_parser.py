@@ -235,7 +235,8 @@ def load_all_shot_counts(mo4_data_dir: str) -> Dict[str, Dict]:
         base_path,
         base_path / "data" / "raw",
         base_path / "MO4-Quantum-OS" / "data" / "raw",
-        Path("C:/Users/invit/Desktop/Fujitsu/MO4-Quantum-OS/data/raw")
+        # Repo-relative fallback: <repo>/data/raw (portable, no local paths)
+        Path(__file__).resolve().parents[3] / "data" / "raw",
     ]
     
     print(f"Searching for data in: {[str(p) for p in search_paths]}")
