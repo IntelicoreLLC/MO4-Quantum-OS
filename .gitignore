@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS noise
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local self-archive (do not commit)
+MO4-Quantum-OS.zip
+
+# Generated simulation outputs
+mo4_*_ideal.csv
+mo4_*_sherbrooke.csv
+mo4_*_state_exploration.json
+
+# Logs
+*.log
